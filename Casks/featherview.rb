@@ -1,6 +1,6 @@
 cask "featherview" do
-  version "0.13.0"
-  sha256 "99e6e04be836baa05279611b98cfa60c0be86eccf59afda6ef9e0a368bc45347"
+  version "0.13.1"
+  sha256 "d7634ec6106b23309d63a24d531240146917b529f9d64737b709979efb14abd9"
 
   url "https://github.com/featherview/featherview/releases/download/v#{version}/Featherview-#{version}.dmg"
   name "Featherview"
